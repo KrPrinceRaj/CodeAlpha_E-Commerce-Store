@@ -1,0 +1,16 @@
+{
+  "name": "aesthetic-ka-14-ecommerce",
+  "version": "1.0.0",
+  "description": "Basic e-commerce site with product listings, cart, auth, and order processing.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
