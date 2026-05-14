@@ -50,3 +50,4 @@ npm run dev
 ```
 
 Runs the app with automatic restart when files change.
+# CodeAlpha_E-Commerce-Store
